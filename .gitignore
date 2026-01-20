@@ -1,0 +1,16 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+venv/
+.env
+
+# Node.js / Next.js (为未来做准备)
+node_modules/
+.next/
+out/
+build/
+.vercel/
